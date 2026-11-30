@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b50"/><stop offset="1" stop-color="#271b50"/></linearGradient><radialGradient id="glow"><stop stop-color="#438eff" stop-opacity=".35"/><stop offset="1" stop-color="#438eff" stop-opacity="0"/></radialGradient></defs>
+<rect width="520" height="290" fill="url(#bg)"/><circle cx="260" cy="140" r="160" fill="url(#glow)"/>
+<g><path d="M150 190h220l-20-95H170z" fill="none" stroke="#75c8ff" stroke-width="6"/><path d="M175 95l85-55 85 55M205 190v-48h45v48m40 0v-48h45v48" fill="none" stroke="#a78bfa" stroke-width="7" stroke-linejoin="round"/><path d="M120 220h280" stroke="#75c8ff" stroke-width="5" stroke-linecap="round"/></g><text x="30" y="260" fill="#f2f5ff" font-family="Arial,sans-serif" font-size="20" font-weight="bold" letter-spacing="3">FARM NI TAGURO</text><text x="490" y="260" fill="#a8bbdf" font-family="Arial,sans-serif" font-size="13" text-anchor="end">PostgreSQL · Livestock</text>
+</svg>
